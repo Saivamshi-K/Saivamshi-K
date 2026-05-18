@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently a final year ug working on cloud based projects<br>👯 I’m looking to collaborate on projects and tech related stuff<br>🤝 I’m looking for help with python and cloud related things<br>🌱 I’m currently learning<br>
+🔭 I’m currently a final year ug working on cloud and aiml based projects<br>👯 I’m looking to collaborate on projects and tech related stuff<br>🤝 I’m looking for help with python and cloud related things<br>🌱 I’m currently learning<br>
 
 
 ## 🌐 Socials:
