@@ -1,18 +1,35 @@
-# 💫 About Me:
-🔭 I’m currently a final year ug working on cloud and aiml based projects<br>👯 I’m looking to collaborate on projects and tech related stuff<br>🤝 I’m looking for help with python and cloud related things<br>🌱 I’m currently learning<br>
+# Sai Vamshi Kampati
 
+## Computer Science Student | Cloud, Machine Learning & Applied Analytics
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Kampati Sai vamshi) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:vamshinithin5@2005) 
+I build practical systems that connect data, cloud workflows, and machine-learning experiments. My current focus is on developing a stronger foundation in Python, AWS, predictive analytics, and responsible AI while turning research ideas into clear, reproducible projects.
 
-# 💻 Tech Stack:
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![AmazonDynamoDB](https://img.shields.io/badge/Amazon%20DynamoDB-4053D6?style=for-the-badge&logo=Amazon%20DynamoDB&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Saivamshi-K&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Saivamshi-K&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Saivamshi-K&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+## Featured work
 
----
-[![](https://visitcount.itsvg.in/api?id=Saivamshi-K&icon=0&color=0)](https://visitcount.itsvg.in)
+- [Portfolio website](https://saikamport-7def68mg.manus.space) — selected projects, experience, skills, and contact information.
+- [Forecasting Cyber Incidents](https://github.com/Saivamshi-K/Forecasting-Cyber-Incidents) — notebook-based classification and short-horizon forecasting experiments using simulated cyber-incident data.
+- [MutaNews](https://github.com/Saivamshi-K/Mutanews-Beyond-Static-Detection-of-Fake-News) — research framework for studying how misinformation can evolve beyond static classification.
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## Technical areas
+
+| Area | Tools and concepts |
+|---|---|
+| Programming | Python, Java, R, SQL, HTML |
+| Data and ML | pandas, NumPy, Matplotlib, Seaborn, scikit-learn, TensorFlow, NLP |
+| Cloud and systems | AWS Lambda, Amazon S3, Amazon DynamoDB |
+| Workflow | Git, GitHub, Jupyter, Google Colab |
+
+## Currently learning
+
+Cloud architecture, applied machine learning, data visualization, and reproducible project documentation.
+
+## Connect
+
+- [LinkedIn](https://www.linkedin.com/in/kampati-sai-vamshi-958178275)
+- [Portfolio](https://saikamport-7def68mg.manus.space)
+- [GitHub](https://github.com/Saivamshi-K)
+- [Email](mailto:vamshinithin5@gmail.com)
+
+## Profile principle
+
+I value clear problem framing, honest evaluation, and documentation that makes technical work easier to understand and build on.
